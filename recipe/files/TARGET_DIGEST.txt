@@ -1,0 +1,9 @@
+image_manifest_digest=sha256:be9ccc3a11c3ebcf9701ce573df96a8140dd7d4d41be5d747bde72729ea3fe78
+config_digest=sha256:6b999d174878a4ab19d53a07c036ffcb1ee30de9e9fbab556241ecddd3798345
+tag=readystack/virtoperator:v1.9.1-CE-debian12-r2
+probe_port=80
+probe_path=/
+probe_timeout=180
+verify_boot=oneshot
+verify_oneshot_arg=--help
+verify_oneshot_expect=--dump-install-strategy
